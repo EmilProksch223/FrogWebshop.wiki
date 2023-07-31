@@ -86,3 +86,5 @@ INSERT INTO `user`(`id`, `admin`, `password`, `username`, `email`, `active`) VAL
 INSERT INTO `user`(`id`, `admin`, `password`, `username`, `email`, `active`) VALUES (3,false,'$2a$10$UfgV4a30WaQom3kvwHrOXuePiMkFWL.bnyGvUzhim0fSm9FbvsW56
 ','emil1234','emil@magicfrog.at',true);
 
+Für den Admin wird "admin" als Passwort verwendet, für die jeweiligen Benutzer, ist es "name1234".
+
