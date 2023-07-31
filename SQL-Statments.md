@@ -2,9 +2,7 @@
 
 On this page several SQL statements are displayed which can be inserted on phpmyadmin, for example to be able to insert several products or users when starting the website for the first time.
 
-
-
-**Products:** 
+## **Products:** 
 
 INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`)
 VALUES (1,true,'Add 3 mana to your mana to your mana pool.','1','Dark Ritual','245.00','10','b');
@@ -38,7 +36,7 @@ INSERT INTO `file`(`id`, `path`) VALUES ('6','img/Produkte_img/cmr-279-hans-erik
 
 
 
-**Users:**
+## **Users:**
 
 INSERT INTO `user`(`id`, `admin`, `password`, `username`, `email`, `active`) VALUES (1,true,'$2y$10$KmwQwJx87vyoLe9RVcKW2etbaZYwYN7nhKIvVvBVyXc1mOQqdCEie','admin','admin@magicfrog.at',true);
 
