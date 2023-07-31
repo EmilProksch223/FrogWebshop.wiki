@@ -2,6 +2,8 @@
 
 On this page several SQL statements are displayed which can be inserted on phpmyadmin, for example to be able to insert several products or users when starting the website for the first time.
 
+
+
 **Products:** 
 
 INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`)
@@ -33,6 +35,8 @@ INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price
 VALUES (6,true,'Whenever Hans Eriksson attacks, reveal the top card of your library. If it`s a creature card, put it onto the battelfield tapped and attacking defending player or a planeswalker they control. Otherwise, put that card into your hand. When you put a creature card into your hand. When you put a creature card onto the battlefield this way, it fights Hans Eriksson.','6','Hans Eriksson','0.18','45','rg');
 
 INSERT INTO `file`(`id`, `path`) VALUES ('6','img/Produkte_img/cmr-279-hans-eriksson.jpg');
+
+
 
 **Users:**
 
