@@ -2,6 +2,8 @@
 
 On this page several SQL statements are displayed which can be inserted on phpmyadmin, for example to be able to insert several products or users when starting the website for the first time.
 
+At the momenent there are 14 products and 3 users to add via SQL Statments.
+
 ## **Products:** 
 
 INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`)
