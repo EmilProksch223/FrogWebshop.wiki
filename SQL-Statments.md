@@ -34,51 +34,51 @@ VALUES (6,true,'Whenever Hans Eriksson attacks, reveal the top card of your libr
 
 INSERT INTO `file`(`id`, `path`) VALUES ('6','img/Produkte_img/cmr-279-hans-eriksson.jpg');
 
-INSERT INTO product(id, active, description, image_url, name, price, quantity, mana_type) 
+INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`) 
 VALUES (7,true,'Flying! Whenerver Rith, the Awakener deals combat damage to a player, you may pay 2 Green Mana. If you do, choose 
 a color, then put a 1/1 green Saproling creature token onto the battlefield for each permanent of that color.','7','Rith, the Awakener','0.11','9','wrg');
 
-INSERT INTO file(id, path) VALUES ('7','img/Produkte_img/dde-48-rith-the-awakener.jpg');
+INSERT INTO `file`(`id`, `path`) VALUES ('7','img/Produkte_img/dde-48-rith-the-awakener.jpg');
 
-INSERT INTO product(id, active, description, image_url, name, price, quantity, mana_type) 
+INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`) 
 VALUES (8,true,'Deathtouch, lifelink! When Wurmcoil Engine dies, create a 3/3 colorless Wurm artifact creature token with deathtouch 
 and a 3/3 colorless Wurm artifact creature token with lifelink.','8','Wurmcoil Engine','11.44','15','');
 
-INSERT INTO file(id, path) VALUES ('8','img/Produkte_img/2xm-308-wurmcoil-engine.jpg');
+INSERT INTO `file`(`id`, `path`) VALUES ('8','img/Produkte_img/2xm-308-wurmcoil-engine.jpg');
 
-INSERT INTO product(id, active, description, image_url, name, price, quantity, mana_type) 
+INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`) 
 VALUES (9,true,'Adds 3 mana of a single color of your choice to your mana pool, then is discarded. Tapping this artifact can be played as an interrupt','9','Black Lotus','7899.00','1','');
 
-INSERT INTO file(id, path) VALUES ('9','img/Produkte_img/lea-232-black-lotus.jpg');
+INSERT INTO `file`(`id`, `path`) VALUES ('9','img/Produkte_img/lea-232-black-lotus.jpg');
 
-INSERT INTO product(id, active, description, image_url, name, price, quantity, mana_type) 
+INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`) 
 VALUES (10,true,'Flying, first strike, lifelink protection from Demons and From Dragons! Some angels protect the meek 
 and innocent. Others seek out and smite evil wherever it lurks.','10','Baneslayer Angel','1.86','9','w');
 
-INSERT INTO file(id, path) VALUES ('10','img/Produkte_img/m10-4-baneslayer-angel.jpg');
+INSERT INTO `file`(`id`, `path`) VALUES ('10','img/Produkte_img/m10-4-baneslayer-angel.jpg');
 
-INSERT INTO product(id, active, description, image_url, name, price, quantity, mana_type) 
+INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`) 
 VALUES (11,true,'Enchant creature! Enchanted creature gets +2/+0 and has trample. When Rancor is put into a graveyard 
 from the battlefield, return Rancor to its owner`s hand.','11','Baneslayer Angel','0.79','22','g');
 
-INSERT INTO file(id, path) VALUES ('11','img/Produkte_img/m13-185-rancor.jpg');
+INSERT INTO `file`(`id`, `path`) VALUES ('11','img/Produkte_img/m13-185-rancor.jpg');
 
-INSERT INTO product(id, active, description, image_url, name, price, quantity, mana_type) 
+INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`) 
 VALUES (12,true,'Legendary Creature - Monkey Pirate! Whenever Ragavan, Nimble Pilferer deals combat damage to a player, create a 
 Treasure token and exile the top card of that player`s library. Until end of turn, you may cast that card.','12','Ragavan, Nimble Pilferer','48.80','7','r');
 
-INSERT INTO file(id, path) VALUES ('12','img/Produkte_img/mh2-138-ragavan-nimble-pilferer.jpg');
+INSERT INTO `file`(`id`, `path`) VALUES ('12','img/Produkte_img/mh2-138-ragavan-nimble-pilferer.jpg');
 
-INSERT INTO product(id, active, description, image_url, name, price, quantity, mana_type) 
+INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`) 
 VALUES (13,true,'Creature - Human Wizard! At the beginning of your upkeep reveal the top card of your library and put that card 
 into your hand. You lose life equal to its converted mana cost.','13','Dark Confidant','16.00','19','b');
 
-INSERT INTO file(id, path) VALUES ('13','img/Produkte_img/rav-81-dark-confidant.jpg');
+INSERT INTO `file`(`id`, `path`) VALUES ('13','img/Produkte_img/rav-81-dark-confidant.jpg');
 
-INSERT INTO product(id, active, description, image_url, name, price, quantity, mana_type) 
+INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`) 
 VALUES (14,true,'Instant! Counter target spell.','14','Counterspell','16.00','19','u');
 
-INSERT INTO file(id, path) VALUES ('14','img/Produkte_img/sld-175-counterspell.jpg');
+INSERT INTO `file`(`id`, `path`) VALUES ('14','img/Produkte_img/sld-175-counterspell.jpg');
 
 
 
