@@ -34,7 +34,7 @@ VALUES (6,true,'Whenever Hans Eriksson attacks, reveal the top card of your libr
 
 INSERT INTO `file`(`id`, `path`) VALUES ('6','img/Produkte_img/cmr-279-hans-eriksson.jpg');
 
-**Users: **
+**Users:**
 
 INSERT INTO `user`(`id`, `admin`, `password`, `username`, `email`, `active`) VALUES (1,true,'$2y$10$KmwQwJx87vyoLe9RVcKW2etbaZYwYN7nhKIvVvBVyXc1mOQqdCEie','admin','admin@magicfrog.at',true);
 
