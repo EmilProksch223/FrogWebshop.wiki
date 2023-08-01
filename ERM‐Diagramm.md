@@ -1,1 +1,1 @@
-![ERM diagramm FrogWebshop](https://github.com/EmilProksch223/FrogWebshop/assets/121087468/5e879e03-7e39-4f77-b0be-b022b37d3658)
+![ERM-Diagramm_FrogWebshop](https://github.com/EmilProksch223/FrogWebshop/assets/121087468/adb6a885-ab18-4a50-ad94-241882e49627)
