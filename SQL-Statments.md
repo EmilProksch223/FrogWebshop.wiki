@@ -57,7 +57,7 @@ VALUES (10,true,'Flying, first strike, lifelink protection from Demons and From 
 INSERT INTO `file`(`id`, `path`) VALUES ('10','img/Produkte_img/m10-4-baneslayer-angel.jpg');
 
 INSERT INTO `product`(`id`, `active`, `description`, `image_url`, `name`, `price`, `quantity`, `mana_type`) 
-VALUES (11,true,'Enchant creature! Enchanted creature gets +2/+0 and has trample. When Rancor is put into a graveyard from the battlefield, return Rancor to its owner`s hand.','11','Baneslayer Angel','0.79','22','g');
+VALUES (11,true,'Enchant creature! Enchanted creature gets +2/+0 and has trample. When Rancor is put into a graveyard from the battlefield, return Rancor to its owner`s hand.','11','Rancor','0.79','22','g');
 
 INSERT INTO `file`(`id`, `path`) VALUES ('11','img/Produkte_img/m13-185-rancor.jpg');
 
