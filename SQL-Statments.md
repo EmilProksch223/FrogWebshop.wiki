@@ -79,7 +79,9 @@ INSERT INTO `file`(`id`, `path`) VALUES ('14','sld-175-counterspell.jpg');
 
 
 
-## **Users: ### (Das Passwort entspricht momentan dem Benutzernamen!)**
+## **Users:**
+
+_**(Das Passwort entspricht momentan dem Benutzernamen!)**_
 
 INSERT INTO `user`(`id`, `admin`, `password`, `username`, `email`, `active`) VALUES (1,true,'$2y$10$KmwQwJx87vyoLe9RVcKW2etbaZYwYN7nhKIvVvBVyXc1mOQqdCEie','admin','admin@magicfrog.at',true);
 
